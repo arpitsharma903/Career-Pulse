@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+pipeline/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# Pipeline data (regenerated on each run)
+*.csv
+extracted.json
+.token
+extracted/
+status_outputs/
+pipeline/logs/
+
+# Pipeline trained model (regenerate with train_type_classifier.py)
+*.joblib
+
+# Keep essential pipeline config
+!pipeline/phrases.json
+
+# Credentials & secrets
+credentials.json
+token.json
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+dist/
+build/
+
+# Temp & cache
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.zip
+dump/
